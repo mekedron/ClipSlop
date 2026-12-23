@@ -105,8 +105,8 @@ const config = {
             label: 'Documentation',
           },
           {
-            // Pill-styled Download button matching the GitHub and Donate
-            // pills on the right. Anchors to the homepage's #download
+            // Pill-styled Download button matching the GitHub
+            // pill on the right. Anchors to the homepage's #download
             // section (the install block) so newcomers can compare
             // Homebrew vs .dmg before committing. Absolute path keeps
             // the link working from docs pages too — those routes don't
@@ -141,23 +141,6 @@ const config = {
               '<span class="navbar-stars__count" data-github-stars>—</span>' +
               '</a>',
           },
-          {
-            // Yellow Donate pill — primary call to support the project.
-            // Styled in src/css/custom.css via .navbar-donate.
-            type: 'html',
-            position: 'right',
-            value:
-              '<a class="navbar-donate" href="https://buymeacoffee.com/mekedron" target="_blank" rel="noopener noreferrer" aria-label="Donate via Buy Me a Coffee">' +
-              '<svg class="navbar-donate__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
-              '<path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>' +
-              '<path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>' +
-              '<line x1="6" y1="1" x2="6" y2="4"></line>' +
-              '<line x1="10" y1="1" x2="10" y2="4"></line>' +
-              '<line x1="14" y1="1" x2="14" y2="4"></line>' +
-              '</svg>' +
-              '<span class="navbar-donate__label">Donate</span>' +
-              '</a>',
-          },
         ],
       },
       footer: {
@@ -186,15 +169,6 @@ const config = {
               {
                 label: 'Issues',
                 href: 'https://github.com/mekedron/ClipSlop/issues',
-              },
-            ],
-          },
-          {
-            title: 'Support',
-            items: [
-              {
-                label: 'Buy Me a Coffee',
-                href: 'https://buymeacoffee.com/mekedron',
               },
             ],
           },

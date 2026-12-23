@@ -281,7 +281,6 @@
 "about.subtitle" = "Procesor de clipboard cu AI";
 "about.version" = "Versiunea %@";
 "about.github" = "Depozit GitHub";
-"about.coffee" = "Cumpără-mi o cafea";
 "about.updates" = "Verifică actualizări";
 "about.libraries" = "Biblioteci terțe";
 "about.libraries.intro" = "ClipSlop folosește următoarele biblioteci open-source:";
@@ -335,7 +334,6 @@
 "menu.model" = "Model: %@";
 "menu.settings" = "Setări...";
 "menu.onboarding" = "Afișează ghidul de inițializare...";
-"menu.coffee" = "Cumpără-mi o cafea ☕";
 "menu.updates" = "Verifică actualizări...";
 "menu.about" = "Despre";
 "menu.quit" = "Ieșire";

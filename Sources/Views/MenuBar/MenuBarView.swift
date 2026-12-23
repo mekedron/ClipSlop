@@ -93,10 +93,6 @@ struct MenuBarView: View {
 
         Divider()
 
-        Button(loc.t("menu.coffee")) {
-            NSWorkspace.shared.open(URL(string: "https://buymeacoffee.com/mekedron")!)
-        }
-
         Button(loc.t("menu.updates")) {
             updater.checkForUpdates()
         }

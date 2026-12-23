@@ -281,7 +281,6 @@
 "about.subtitle" = "Processador de área de transferência com IA";
 "about.version" = "Versão %@";
 "about.github" = "Repositório GitHub";
-"about.coffee" = "Pague-me um Café";
 "about.updates" = "Verificar Atualizações";
 "about.libraries" = "Bibliotecas de Terceiros";
 "about.libraries.intro" = "O ClipSlop utiliza as seguintes bibliotecas de código aberto:";
@@ -335,7 +334,6 @@
 "menu.model" = "Modelo: %@";
 "menu.settings" = "Definições...";
 "menu.onboarding" = "Mostrar Introdução...";
-"menu.coffee" = "Pague-me um Café ☕";
 "menu.updates" = "Verificar Atualizações...";
 "menu.about" = "Sobre";
 "menu.quit" = "Sair";

@@ -281,7 +281,6 @@
 "about.subtitle" = "Elaboratore di appunti con IA";
 "about.version" = "Versione %@";
 "about.github" = "Repository GitHub";
-"about.coffee" = "Offrimi un caff\U00E8";
 "about.updates" = "Verifica aggiornamenti";
 "about.libraries" = "Librerie di terze parti";
 "about.libraries.intro" = "ClipSlop utilizza le seguenti librerie open source:";
@@ -335,7 +334,6 @@
 "menu.model" = "Modello: %@";
 "menu.settings" = "Impostazioni...";
 "menu.onboarding" = "Mostra introduzione...";
-"menu.coffee" = "Offrimi un caff\U00E8 \U2615";
 "menu.updates" = "Verifica aggiornamenti...";
 "menu.about" = "Informazioni";
 "menu.quit" = "Esci";

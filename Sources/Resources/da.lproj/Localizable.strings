@@ -281,7 +281,6 @@
 "about.subtitle" = "AI-drevet udklipsholderbehandler";
 "about.version" = "Version %@";
 "about.github" = "GitHub-repository";
-"about.coffee" = "Køb mig en kaffe";
 "about.updates" = "Søg efter opdateringer";
 "about.libraries" = "Tredjepartsbiblioteker";
 "about.libraries.intro" = "ClipSlop bruger følgende open source-biblioteker:";
@@ -335,7 +334,6 @@
 "menu.model" = "Model: %@";
 "menu.settings" = "Indstillinger...";
 "menu.onboarding" = "Vis introduktion...";
-"menu.coffee" = "Køb mig en kaffe";
 "menu.updates" = "Søg efter opdateringer...";
 "menu.about" = "Om";
 "menu.quit" = "Afslut";

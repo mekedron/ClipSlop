@@ -281,7 +281,6 @@
 "about.subtitle" = "ИИ-обработчик буфера обмена";
 "about.version" = "Версия %@";
 "about.github" = "Репозиторий GitHub";
-"about.coffee" = "Угостить кофе";
 "about.updates" = "Проверить обновления";
 "about.libraries" = "Сторонние библиотеки";
 "about.libraries.intro" = "ClipSlop использует следующие библиотеки с открытым исходным кодом:";
@@ -335,7 +334,6 @@
 "menu.model" = "Модель: %@";
 "menu.settings" = "Настройки...";
 "menu.onboarding" = "Показать введение...";
-"menu.coffee" = "Угостить кофе ☕";
 "menu.updates" = "Проверить обновления...";
 "menu.about" = "О программе";
 "menu.quit" = "Выход";

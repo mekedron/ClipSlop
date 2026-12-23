@@ -281,7 +281,6 @@
 "about.subtitle" = "Procesador de portapapeles con IA";
 "about.version" = "Versión %@";
 "about.github" = "Repositorio en GitHub";
-"about.coffee" = "Invitame un cafe";
 "about.updates" = "Buscar actualizaciones";
 "about.libraries" = "Librerias de terceros";
 "about.libraries.intro" = "ClipSlop usa las siguientes librerias de codigo abierto:";
@@ -335,7 +334,6 @@
 "menu.model" = "Modelo: %@";
 "menu.settings" = "Ajustes...";
 "menu.onboarding" = "Mostrar bienvenida...";
-"menu.coffee" = "Invitame un cafe";
 "menu.updates" = "Buscar actualizaciones...";
 "menu.about" = "Acerca de";
 "menu.quit" = "Salir";

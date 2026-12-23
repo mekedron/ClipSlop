@@ -281,7 +281,6 @@
 "about.subtitle" = "AI-gestuurde klembordverwerker";
 "about.version" = "Versie %@";
 "about.github" = "GitHub-repository";
-"about.coffee" = "Koop een koffie voor me";
 "about.updates" = "Controleren op updates";
 "about.libraries" = "Bibliotheken van derden";
 "about.libraries.intro" = "ClipSlop maakt gebruik van de volgende opensourcebibliotheken:";
@@ -335,7 +334,6 @@
 "menu.model" = "Model: %@";
 "menu.settings" = "Instellingen...";
 "menu.onboarding" = "Introductie tonen...";
-"menu.coffee" = "Koop een koffie voor me";
 "menu.updates" = "Controleren op updates...";
 "menu.about" = "Over";
 "menu.quit" = "Stop";

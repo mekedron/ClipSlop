@@ -281,7 +281,6 @@
 "about.subtitle" = "Przetwarzanie schowka z AI";
 "about.version" = "Wersja %@";
 "about.github" = "Repozytorium GitHub";
-"about.coffee" = "Postaw mi kawę";
 "about.updates" = "Sprawdź aktualizacje";
 "about.libraries" = "Biblioteki zewnętrzne";
 "about.libraries.intro" = "ClipSlop korzysta z następujących bibliotek open-source:";
@@ -335,7 +334,6 @@
 "menu.model" = "Model: %@";
 "menu.settings" = "Ustawienia...";
 "menu.onboarding" = "Pokaż wprowadzenie...";
-"menu.coffee" = "Postaw mi kawę ☕";
 "menu.updates" = "Sprawdź aktualizacje...";
 "menu.about" = "O aplikacji";
 "menu.quit" = "Zakończ";

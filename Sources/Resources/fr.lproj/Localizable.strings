@@ -281,7 +281,6 @@
 "about.subtitle" = "Processeur de presse-papiers alimenté par l'IA";
 "about.version" = "Version %@";
 "about.github" = "Dépôt GitHub";
-"about.coffee" = "Offrir un café";
 "about.updates" = "Vérifier les mises à jour";
 "about.libraries" = "Bibliothèques tierces";
 "about.libraries.intro" = "ClipSlop utilise les bibliothèques open source suivantes :";
@@ -335,7 +334,6 @@
 "menu.model" = "Modèle : %@";
 "menu.settings" = "Réglages...";
 "menu.onboarding" = "Afficher l'introduction...";
-"menu.coffee" = "Offrir un café ☕";
 "menu.updates" = "Vérifier les mises à jour...";
 "menu.about" = "À propos";
 "menu.quit" = "Quitter";

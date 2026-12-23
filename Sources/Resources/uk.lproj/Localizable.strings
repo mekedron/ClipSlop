@@ -281,7 +281,6 @@
 "about.subtitle" = "Обробка буфера обміну на базі ШІ";
 "about.version" = "Версія %@";
 "about.github" = "Репозиторій GitHub";
-"about.coffee" = "Купити мені каву";
 "about.updates" = "Перевірити оновлення";
 "about.libraries" = "Сторонні бібліотеки";
 "about.libraries.intro" = "ClipSlop використовує такі бібліотеки з відкритим кодом:";
@@ -335,7 +334,6 @@
 "menu.model" = "Модель: %@";
 "menu.settings" = "Параметри...";
 "menu.onboarding" = "Показати ознайомлення...";
-"menu.coffee" = "Купити мені каву ☕";
 "menu.updates" = "Перевірити оновлення...";
 "menu.about" = "Про програму";
 "menu.quit" = "Вийти";

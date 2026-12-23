@@ -281,7 +281,6 @@
 "about.subtitle" = "Tekoälypohjainen leikepöydän käsittelijä";
 "about.version" = "Versio %@";
 "about.github" = "GitHub-arkisto";
-"about.coffee" = "Tarjoa kahvit";
 "about.updates" = "Tarkista päivitykset";
 "about.libraries" = "Kolmannen osapuolen kirjastot";
 "about.libraries.intro" = "ClipSlop käyttää seuraavia avoimen lähdekoodin kirjastoja:";
@@ -335,7 +334,6 @@
 "menu.model" = "Malli: %@";
 "menu.settings" = "Asetukset...";
 "menu.onboarding" = "Näytä perehdytys...";
-"menu.coffee" = "Tarjoa kahvit ☕";
 "menu.updates" = "Tarkista päivitykset...";
 "menu.about" = "Tietoja";
 "menu.quit" = "Lopeta";

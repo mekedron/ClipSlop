@@ -281,7 +281,6 @@
 "about.subtitle" = "MI-alapú vágólap-feldolgozó";
 "about.version" = "Verzió: %@";
 "about.github" = "GitHub adattár";
-"about.coffee" = "Kávé meghívás";
 "about.updates" = "Frissítések keresése";
 "about.libraries" = "Harmadik féltől származó könyvtárak";
 "about.libraries.intro" = "A ClipSlop a következő nyílt forráskódú könyvtárakat használja:";
@@ -335,7 +334,6 @@
 "menu.model" = "Modell: %@";
 "menu.settings" = "Beállítások...";
 "menu.onboarding" = "Bemutató megjelenítése...";
-"menu.coffee" = "Kávé meghívás ☕";
 "menu.updates" = "Frissítések keresése...";
 "menu.about" = "Névjegy";
 "menu.quit" = "Kilépés";

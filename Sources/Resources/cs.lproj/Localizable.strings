@@ -281,7 +281,6 @@
 "about.subtitle" = "Zpracování schránky pomocí AI";
 "about.version" = "Verze %@";
 "about.github" = "GitHub repozitář";
-"about.coffee" = "Kupte mi kafe";
 "about.updates" = "Zkontrolovat aktualizace";
 "about.libraries" = "Knihovny třetích stran";
 "about.libraries.intro" = "ClipSlop používá následující open-source knihovny:";
@@ -335,7 +334,6 @@
 "menu.model" = "Model: %@";
 "menu.settings" = "Nastavení...";
 "menu.onboarding" = "Zobrazit průvodce...";
-"menu.coffee" = "Kupte mi kafe ☕";
 "menu.updates" = "Zkontrolovat aktualizace...";
 "menu.about" = "O aplikaci";
 "menu.quit" = "Ukončit";

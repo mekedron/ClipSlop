@@ -336,7 +336,6 @@
 "about.subtitle" = "AI-powered clipboard processor";
 "about.version" = "Version %@";
 "about.github" = "GitHub Repository";
-"about.coffee" = "Buy Me a Coffee";
 "about.updates" = "Check for Updates";
 "about.libraries" = "Third-Party Libraries";
 "about.libraries.intro" = "ClipSlop uses the following open-source libraries:";
@@ -407,7 +406,6 @@
 "menu.model" = "Model: %@";
 "menu.settings" = "Settings...";
 "menu.onboarding" = "Show Onboarding...";
-"menu.coffee" = "Buy Me a Coffee ☕";
 "menu.updates" = "Check for Updates...";
 "menu.about" = "About";
 "menu.quit" = "Quit";

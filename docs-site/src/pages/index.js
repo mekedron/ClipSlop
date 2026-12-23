@@ -878,27 +878,13 @@ function Support() {
         <div className={clsx(styles.support, styles.supportJoined)}>
           <div className={styles.supportEyebrow}>Support the project</div>
           <h2 className={styles.supportH}>
-            Like ClipSlop? <em>Keep it caffeinated.</em>
+            Like ClipSlop? <em>Keep your coffee.</em>
           </h2>
           <p className={styles.supportLede}>
             ClipSlop is free and MIT-licensed — no ads, no telemetry, no
-            subscription. If it&rsquo;s saved you a few keystrokes, the best
-            ways to help are a star on GitHub and a one-time tip via Buy Me a
-            Coffee. Both go a long way.
+            subscription. I live in Finland, where making software for free is perfectly legal, but asking for a coffee in return is unlicensed money collection. So please keep your gratitude strictly non-monetary. A GitHub star is, as far as I know, still legal.
           </p>
           <div className={styles.supportCtas}>
-            <Link
-              className={clsx(styles.btn, styles.btnDonate)}
-              href="https://buymeacoffee.com/mekedron">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M18 8h1a4 4 0 0 1 0 8h-1" />
-                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z" />
-                <line x1="6" y1="1" x2="6" y2="4" />
-                <line x1="10" y1="1" x2="10" y2="4" />
-                <line x1="14" y1="1" x2="14" y2="4" />
-              </svg>
-              Donate via Buy Me a Coffee
-            </Link>
             <Link
               className={clsx(styles.btn, styles.btnGhost)}
               href="https://github.com/mekedron/ClipSlop">

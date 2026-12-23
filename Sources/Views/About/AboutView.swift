@@ -29,10 +29,6 @@ struct AboutView: View {
                 aboutLink(loc.t("about.github"), icon: "chevron.left.forwardslash.chevron.right",
                           url: "https://github.com/mekedron/ClipSlop")
 
-                aboutLink(loc.t("about.coffee"), icon: "cup.and.saucer",
-                          url: "https://buymeacoffee.com/mekedron",
-                          tint: .orange)
-
                 Button {
                     // Lower the settings window so Sparkle's update dialog appears on top
                     if let settingsWindow = NSApp.windows.first(where: { $0.title == Loc.shared.t("window.settings") }) {

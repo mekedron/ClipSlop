@@ -11,8 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mekedron/ClipSlop/releases/latest">Download</a> &nbsp;·&nbsp;
-  <a href="https://buymeacoffee.com/mekedron">Buy Me a Coffee ☕</a>
+  <a href="https://github.com/mekedron/ClipSlop/releases/latest">Download</a>
 </p>
 
 ---
@@ -309,4 +308,4 @@ MIT License — see [LICENSE](LICENSE).
 
 ## Support
 
-If ClipSlop saves you time, consider [buying me a coffee ☕](https://buymeacoffee.com/mekedron)
+**No coffee button here.** I live in Finland, where making something for free is perfectly legal, but asking for a “thank you” coffee in return is unlicensed money collection, and a lone developer can't get the licence. So please keep your gratitude strictly non-monetary. A GitHub star is, as far as I know, still legal.

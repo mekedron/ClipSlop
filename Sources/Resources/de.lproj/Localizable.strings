@@ -281,7 +281,6 @@
 "about.subtitle" = "KI-gestützter Zwischenablage-Prozessor";
 "about.version" = "Version %@";
 "about.github" = "GitHub-Repository";
-"about.coffee" = "Einen Kaffee spendieren";
 "about.updates" = "Nach Updates suchen";
 "about.libraries" = "Drittanbieter-Bibliotheken";
 "about.libraries.intro" = "ClipSlop verwendet die folgenden Open-Source-Bibliotheken:";
@@ -335,7 +334,6 @@
 "menu.model" = "Modell: %@";
 "menu.settings" = "Einstellungen...";
 "menu.onboarding" = "Einführung anzeigen...";
-"menu.coffee" = "Einen Kaffee spendieren ☕";
 "menu.updates" = "Nach Updates suchen...";
 "menu.about" = "Über";
 "menu.quit" = "Beenden";
